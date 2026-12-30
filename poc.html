@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="utf-8"><title>mrogi XSS proof</title></head>
+<body>
+<h1>mrogi XSS proof 2026-12-30</h1>
+<p>1. This page is stored on: <b>mr-ogi.github.io</b></p>
+<p>2. Its JavaScript runs on: <b id="o">script did not run</b></p>
+<p>Harmless test: it reads no data and sends nothing.</p>
+<script>document.getElementById('o').textContent = location.origin;
+setTimeout(function () { alert('XSS on ' + document.domain); }, 500);</script>
+</body>
+</html>
